@@ -1,47 +1,69 @@
 :root {
-  --bg: #fffaf0;
-  --text: #1f2933;
-  --accent: #c2410c;
+    --bg: #062b24;
+    --emerald: #0c4b3c;
+    --blue: #8cdeff;
+    --yellow: #ffcc00;
+    --text: #ffffff;
 }
 
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
+
 body {
-  margin: 0;
-  padding: 2rem 1rem;
-  background: var(--bg);
-  color: var(--text);
-  font-family: Georgia, serif;
-  font-size: 18px;
+    margin: 0;
+    padding: 2rem 1rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+h1 {
+    color: var(--yellow);
 }
 
 form {
-  max-width: 32rem;
+    max-width: 32rem;
+    padding: 1rem;
+    background: var(--emerald);
+    border: 5px solid var(--blue);
 }
+
 label {
-  display: block;
-  margin-bottom: 0.25rem;
+    display: block;
+    margin-bottom: 0.25rem;
 }
+
 input,
 textarea,
 button {
-  font: inherit;
+    font: inherit;
 }
+
 input,
 textarea {
-  width: 100%;
-  padding: 0.75rem;
-  border: 2px solid var(--text);
-  background: white;
-  color: var(--text);
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--blue);
+    background: white;
+    color: var(--bg);
 }
+
 input:focus,
 textarea:focus,
 button:focus {
-  outline: 3px solid var(--accent);
-  outline-offset: 2px;
+    outline: 3px solid var(--yellow);
+    outline-offset: 2px;
 }
+
 button {
-  font: inherit;
+    padding: 0.5rem 1rem;
+    background: var(--yellow);
+    color: var(--bg);
+    border: 2px solid var(--blue);
+}
+
+a {
+    color: var(--blue);
 }

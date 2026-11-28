@@ -8,28 +8,33 @@
 </head>
 <body>
     <main>
-        <h1>
-            <h1>Get in touch</h1>
-            <p>All fields are required.</p>
-        </h1>
-        <form>
+        <h1>Get in touch</h1>
+        <p>All fields are required.</p>
+
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="73d42118-6526-4ee8-ac15-42bb573e3d00">
+            <input type="hidden" name="redirect" value="https://ahammond10.github.io/desn368-portfolio/workshops/form/thanks.html">
+            <input type="checkbox" name="botcheck" style="display: none;">
+
             <p>
                 <label for="name">Your name</label>
                 <input type="text" id="name" name="name" required>
             </p>
+
             <p>
                 <label for="email">Your email</label>
                 <input type="email" id="email" name="email" required>
             </p>
+
             <p>
                 <label for="message">What do you need made?</label>
                 <textarea id="message" name="message" rows="5" required></textarea>
             </p>
+
             <p>
                 <button type="submit">Send</button>
             </p>
         </form>
     </main>
-    
 </body>
 </html>
