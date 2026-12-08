@@ -5,6 +5,8 @@
   --bar: #2e414b;
   --text: #effff6;
   --mint: #a2dcc4;
+  --heading-font: "Barlow Semi Condensed", Arial, sans-serif;
+  --body-font: "Roboto", Arial, sans-serif;
 }
 
 /* Base styles */
@@ -20,7 +22,7 @@ body {
   margin: 0;
   background: var(--page);
   color: var(--text);
-  font-family: "Roboto", Arial, sans-serif;
+  font-family: var(--body-font);
   font-size: 20px;
   line-height: 1.2;
 }
@@ -30,7 +32,7 @@ h1, h2, h3, p {
 }
 
 h1, h2, h3, .request-button {
-  font-family: "Barlow Semi Condensed", Arial, sans-serif;
+  font-family: var(--heading-font);
 }
 
 h1, #about h2 {
