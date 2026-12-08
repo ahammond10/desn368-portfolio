@@ -79,8 +79,16 @@ nav {
   gap: 24px;
 }
 
-nav, footer a {
+nav {
   margin: 0 0 0 auto;
+}
+
+/* Fixes footer from touching */
+footer {
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 16px;
 }
 
 /* Intro */
