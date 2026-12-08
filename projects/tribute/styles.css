@@ -1,0 +1,139 @@
+
+body {
+  background-color: white;
+  color: white;
+  font-family: "Sensation", sans-serif;
+  font-size: 15px;
+  text-align: center;
+  line-height: 1.3;
+  margin: 0;
+  padding: 14px;
+}
+
+header, main {
+  background-color: #4E4293;
+  max-width: 674px;
+  margin: auto;
+  border-left: 14px solid #E76B32;
+  border-right: 14px solid #E76B32;
+  box-sizing: border-box;
+}
+
+header {
+  height: 178px;
+  padding-top: 30px;
+  border-top: 14px solid #E76B32;
+}
+
+h1 {
+  font-family: "Saiyan Sans", sans-serif;
+  font-size: 48px;
+  font-weight: normal;
+  color: #FEF101;
+  margin: 0;
+}
+
+h2 {
+  font-family: "Saiyan Sans", sans-serif;
+  font-size: 24px;
+  font-weight: normal;
+  color: #FEF101;
+}
+
+header p {
+  margin-top: 8px;
+}
+
+main {
+  padding-bottom: 24px;
+  border-bottom: 14px solid #E76B32;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 24px;
+}
+
+section {
+  margin: auto;
+  padding: 0 15px;
+}
+
+.biography {
+  max-width: 320px;
+  margin-top: 32px;
+  font-size: 12px;
+}
+
+.history {
+  margin-top: 76px;
+}
+
+.timeline {
+  max-width: 390px;
+  margin: auto;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.timeline li {
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.quote {
+  margin-top: 42px;
+}
+
+blockquote {
+  max-width: 175px;
+  margin: auto;
+  padding: 0;
+  font-size: 15px;
+}
+
+.quote p {
+  margin-top: 22px;
+}
+
+.a {
+  margin-top: 54px;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+}
+
+.links li {
+  font-size: 12px;
+}
+
+.links a {
+  color: white;
+  text-decoration: underline;
+}
+
+.links a:hover {
+  color: #FEF101;
+  background-color: #3C3276;
+}
+
+.links a:focus {
+  color: #FEF101;
+  background-color: #3C3276;
+  outline: 2px solid #FEF101;
+}
+
+.hidden {
+  display: none;
+}
