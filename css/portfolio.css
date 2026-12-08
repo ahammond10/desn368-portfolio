@@ -123,6 +123,7 @@ footer {
   margin: auto;
   padding: 14px;
   border-radius: 16px;
+  transition: background-color 0.2s;
 }
 
 .request-button:link,
@@ -132,6 +133,10 @@ footer {
   color: var(--page);
   background: var(--mint);
 }
+.request-button:hover {
+  background-color: var(--text);
+}
+
 /* About */
 #about {
   display: flex;
