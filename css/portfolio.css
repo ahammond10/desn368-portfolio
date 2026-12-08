@@ -122,7 +122,7 @@ footer {
 }
 
 .hero h1 {
-  animation: fade-in 0.6s;
+  animation: fade-in 1.5s;
 }
 
 .request-button, button {
