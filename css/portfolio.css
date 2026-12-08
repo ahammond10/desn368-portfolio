@@ -1,0 +1,301 @@
+/* Colors */
+:root {
+  --page: #191b1a;
+  --panel: #3b403d;
+  --bar: #2e414b;
+  --text: #effff6;
+  --mint: #a2dcc4;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1, h2, h3, .request-button {
+  font-family: "Barlow Semi Condensed", Arial, sans-serif;
+}
+
+h1, #about h2 {
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+h3, nav, .hero p, .request-button {
+  font-size: 25px;
+}
+
+a {
+  color: var(--text);
+}
+
+a:hover {
+  color: var(--mint);
+}
+
+section {
+  scroll-margin-top: 96px;
+}
+
+/* Header and footer */
+.top-bar, footer {
+  display: flex;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--bar);
+}
+
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav, footer a {
+  margin: 0 0 0 auto;
+}
+
+/* Intro */
+.hero {
+  padding: 52px 16px 28px;
+  text-align: center;
+}
+
+.hero p {
+  margin: 8px 0 20px;
+}
+
+.request-button, button {
+  background: var(--mint);
+  color: var(--page);
+  border: 1px solid black;
+}
+
+.request-button {
+  display: block;
+  max-width: 300px;
+  margin: auto;
+  padding: 14px;
+  border-radius: 16px;
+}
+
+.request-button:hover {
+  color: var(--page);
+}
+
+/* About */
+#about {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 32px;
+  background: var(--panel);
+}
+
+#about img {
+  display: block;
+  width: 170px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+#about p {
+  max-width: 1020px;
+  font-size: 24px;
+}
+
+/* Services and work */
+#services, .work {
+  padding: 36px 32px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.service, .project {
+  max-width: 100%;
+  padding: 20px;
+  background: var(--panel);
+  border-radius: 20px;
+}
+
+.service {
+  width: 312px;
+  min-height: 130px;
+}
+
+.service p {
+  margin-top: 6px;
+}
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 23%;
+  min-height: 118px;
+}
+
+/* Contact form */
+#contact {
+  margin: 40px 0;
+  padding: 24px 32px;
+  background: var(--panel);
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 12px auto 0;
+}
+
+form p {
+  flex: 1;
+  min-width: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+input, textarea, button {
+  font: inherit;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  padding: 6px;
+  background: #d9d9d9;
+  border: 2px solid black;
+}
+
+button {
+  padding: 6px 32px;
+  margin-top: auto;
+}
+
+a:focus, input:focus, textarea:focus, button:focus {
+  outline: 3px solid var(--mint);
+  outline-offset: 2px;
+}
+
+/* Reflection page */
+.reflection {
+  max-width: 740px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.reflection p {
+  margin: 20px 0;
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  .top-bar, #about, .cards, form, footer {
+    flex-direction: column;
+  }
+
+  .top-bar, footer {
+    gap: 8px;
+    padding: 16px 8px;
+    text-align: center;
+  }
+
+  nav, footer a {
+    margin: 0;
+  }
+
+  nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  section {
+    scroll-margin-top: 130px;
+  }
+
+  .hero {
+    padding: 32px 16px;
+  }
+
+  .hero h1 {
+    max-width: 290px;
+    margin: auto;
+  }
+
+  #about {
+    gap: 8px;
+    padding: 16px 12px 32px;
+  }
+
+  #about h2 {
+    font-size: 40px;
+  }
+
+  #about p {
+    font-size: 20px;
+  }
+
+  #services, .work {
+    padding: 24px 16px;
+  }
+
+  #services h2, .work h2 {
+    text-align: center;
+  }
+
+  .cards {
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  .project {
+    width: 285px;
+  }
+
+  #contact {
+    padding: 24px;
+  }
+
+  form p {
+    width: 100%;
+  }
+}
