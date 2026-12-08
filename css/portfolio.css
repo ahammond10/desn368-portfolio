@@ -48,12 +48,22 @@ h3, nav, .hero p, .request-button {
   font-size: 25px;
 }
 
-a {
+
+a:link {
   color: var(--text);
 }
 
-a:hover {
+a:visited {
   color: var(--mint);
+}
+
+a:hover {
+  color: white;
+}
+
+a:active {
+  color: var(--mint);
+  background: var(--bar);
 }
 
 section {
@@ -115,10 +125,13 @@ footer {
   border-radius: 16px;
 }
 
-.request-button:hover {
+.request-button:link,
+.request-button:visited,
+.request-button:hover,
+.request-button:active {
   color: var(--page);
+  background: var(--mint);
 }
-
 /* About */
 #about {
   display: flex;
