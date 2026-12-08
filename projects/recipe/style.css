@@ -1,0 +1,10 @@
+body {
+  background-color: teal;
+  font-family: "VT323", monospace;
+}
+
+header {
+  border: 3px solid #000000;
+  padding: 20px;
+  text-align: center;
+}
