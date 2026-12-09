@@ -62,7 +62,7 @@ Build page, Part 3, Technical requirements.
 - [x] Every `label` in my form has a `for` that matches its field’s `id`.
 - [x] A field shows a visible outline when it has focus.
 - [x] A test message from my form reached my email through Web3Forms.
-- [ ] After it sends, my form lands on my own `thanks.html`.
+- [x] After it sends, my form lands on my own `thanks.html`.
 - [x] Every image has descriptive `alt` text.
 - [x] My own favicon shows in the browser tab.
 
@@ -75,18 +75,18 @@ Build page, Part 4.
 - [x] **Your design, then and now:** answered in three to five sentences.
 - [x] **Your process:** answered in three to five sentences.
 - [x] **What’s next:** answered in three to five sentences.
-- [ ] Wrote all five answers myself, in my own words.
+- [x] Wrote all five answers myself, in my own words.
 
 ## Part 6 · README
 Build page, Part 1, and AI and sources. The README templates are in the templates repository.
 
 - [x] Replaced my `README.md` with a README template.
-- [ ] Replaced every `[bracketed]` part with my own words and links.
+- [x] Replaced every `[bracketed]` part with my own words and links.
 - [x] It has my live address and a link to my learning log.
-- [ ] It says what I offer, who it is for, my call to action and my three services.
+- [x] It says what I offer, who it is for, my call to action and my three services.
 - [x] Design direction: my two fonts, my five colors and a link to my Figma file.
 - [x] It lists my recipe, my tribute, my field guide and my service work, each with one sentence and a link.
-- [ ] It credits any image, icon or other asset I did not make.
+- [x] It credits any image, icon or other asset I did not make.
 - [x] It lists the tutorials and other resources I used.
 - [x] It names any AI I used and lists my prompts, or says “No AI assistance used”.
 - [x] Deleted the “How to use” comment block at the top.

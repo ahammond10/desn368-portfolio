@@ -79,7 +79,11 @@ I built a contact form that sends website requests to my email, so clients can r
 ### Assets
 
 - I used a photo of myself in the About section and reused the favicon from my Akira Toriyama tribute project.
-- I used [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed) for headings and [Roboto](https://fonts.google.com/specimen/Roboto) for body text.
+- **Portfolio:** I used my own photo in the About section and reused the favicon from my Akira Toriyama tribute project.
+- **Anabolic French Toast:** The cooking image shows the recipe creator making French toast. My recipe page links to the [recipe video](https://www.youtube.com/watch?v=z-p84S56h3U). I also used an animated city GIF from [add original GIF source here].
+- **Shiny Mew Catch Guide:** I used Pokémon Emerald artwork for shiny Mew, the starters, the Master Ball, the gym leaders, and the map.
+- **Akira Toriyama Tribute:** I used a portrait of Akira Toriyama.
+- **Fonts:** I used [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed), [Roboto](https://fonts.google.com/specimen/Roboto), and [VT323](https://fonts.google.com/specimen/VT323) from Google Fonts. My tribute page uses [Saiyan Sans](https://fonts.cdnfonts.com/css/saiyan-sans) and [Sensation](https://fonts.cdnfonts.com/css/sensation) from CDNFonts.
 
 ### Tutorials and resources
 
