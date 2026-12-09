@@ -23,74 +23,79 @@ My call to action: [the words on your button]
 
 ## Design direction
 
-For my site, I pursued a [describe your vibe in 2-3 words] aesthetic.
 
-- **Heading font:** [Font Name]
-- **Body font:** [Font Name]
-- **Background:** [Hex Code]
-- **Text:** [Hex Code]
-- **Accent:** [Hex Code]
-- **Secondary:** [Hex Code]
-- **Error or success:** [Hex Code]
+I used a dark background with off-white text and a seafoam button so “Request a website” stands out.
 
-[View my Figma file](https://www.figma.com/file/[your-figma-link])
+- **Heading font:** Barlow Semi Condensed
+- **Body font:** Roboto
+- **Page background:** Charcoal (`#191B1A`)
+- **Text:** Off-white (`#EFFFF6`)
+- **Button accent:** Seafoam (`#A2DCC4`)
+- **Cards and sections:** Gray (`#3B403D`)
+- **Header and footer:** Muted blue (`#2E414B`)
+
+[View my Figma file](https://www.figma.com/design/u4I9tIZ7tl4QfwPSe2KXeW/portfolio-landing-hammond-f26?node-id=1-3&p=f&t=hz3DI1gQ6uh1zaSg-0)
 
 ## Featured projects
 
-### The Recipe
+### Anabolic French Toast
 
-[1-sentence description]
+I made a recipe page that lists the ingredients and steps for making anabolic French toast.
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/recipe/)
+[View the recipe](https://ahammond10.github.io/desn368-portfolio/projects/recipe/)
 
-### Tribute Site
+### Akira Toriyama Tribute
 
-[1-sentence description]
+I built a tribute page with a timeline of Akira Toriyama’s life and his work on Dragon Ball.
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/tribute/)
+[View the tribute](https://ahammond10.github.io/desn368-portfolio/projects/tribute/)
 
-### Field Guide
+### Shiny Mew Catch Guide
 
-[1-sentence description]
+I made a step-by-step guide to finding and catching shiny Mew in Pokémon Emerald.
 
-[View project](https://[your-username].github.io/[your-repo-name]/projects/field-guide/)
+[View the guide](https://ahammond10.github.io/desn368-portfolio/projects/field-guide/)
 
-### [Work that shows your service]
+### Contact Form
 
-[1-sentence description]
+I built a contact form that sends website requests to my email, so clients can reach me directly from my portfolio.
 
-[View it](https://[your-link])
+[Try the contact form](https://ahammond10.github.io/desn368-portfolio/workshops/form/)
 
 ## Technical skills demonstrated
 
-- Semantic HTML
-- CSS layout with [Flexbox, Grid, or both]
-- Responsive design with media queries
-- CSS custom properties (variables)
-- CSS transitions and keyframe animation
-- A contact form with labels and visible focus
-- Version control with Git and GitHub
+- Used semantic HTML to organize the page into sections and service cards.
+- Used Flexbox for the navigation, cards, and footer.
+- Used a 640px media query to stack the layout on mobile.
+- Stored my colors and fonts in CSS variables.
+- Styled all four link states and added a visible outline for keyboard focus.
+- Added a hover transition to “Request a website” and a keyframe animation to the Send button.
+- Connected a labeled contact form to Web3Forms and tested email delivery.
+- Used Git and GitHub to track changes and GitHub Pages to publish the site.
 
 ## Credits and citations
 
 ### Assets
 
-[List any images, icons or other assets you did not make]
+- I used a photo of myself in the About section and reused the favicon from my Akira Toriyama tribute project.
+- I used [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed) for headings and [Roboto](https://fonts.google.com/specimen/Roboto) for body text.
 
 ### Tutorials and resources
 
-[Any tutorials or other resources that helped]
+- I used my [Shiny Mew Catch Guide](projects/field-guide/) as a reference for Flexbox and the 640px mobile breakpoint.
+- I used my [Week 9 contact form workshop](workshops/form/) and [Web3Forms](https://web3forms.com/) to set up the contact form.
+- I used the [DESN 368 README template](https://github.com/sicxz/desn368-readme-templates) to organize this README.
 
 ### AI assistance
 
-[If used: name the AI and list the prompts you used, such as "Asked Claude why my grid overflowed on a phone"]
+I used ChatGPT to help write and revise HTML and CSS, troubleshoot the site, and draft parts of this README. Some of my prompts were:
 
-[If none: "No AI assistance used"]
+- “Why is my footer link and paragraph connected? how do I fix”
+- “whats the difference earlier we changed the div to article whats exactly is the difference”
+- “Why is this keyframe looks dumb and its making my picture fade in too for some reason”
 
 ## Reflection
 
-[Read my reflection](https://[your-username].github.io/[your-repo-name]/reflection.html)
+[Read my portfolio reflection](https://ahammond10.github.io/desn368-portfolio/reflection.html)
 
----
-
-© 2026 [Your Name]. Built for DESN 368 at Eastern Washington University.
+© 2026 Aiden Hammond. Built for DESN 368 at Eastern Washington University.
