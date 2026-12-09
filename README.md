@@ -13,9 +13,9 @@ This repository documents my journey through DESN 368, where I learned to build 
 
 ## My service
 
-I make [what you offer] for [who it is for].
+I build portfolio websites for barbers, artists, and photographers who want to show their work and make it easy for clients to get in touch.
 
-My call to action: [the words on your button]
+My call to action is “Request a website.”
 
 - Barber websites
 - Art websites

@@ -207,11 +207,15 @@ button:active {
 }
 
 .project {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   width: 23%;
-  min-height: 118px;
+}
+
+.project img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 12px;
 }
 
 /* Contact form */
