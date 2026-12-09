@@ -25,7 +25,7 @@ Design page, and build page, Part 2.
 - [x] `Design` has a `Mobile` frame, 375px wide.
 - [x] `Design` has a `Desktop` frame, 1280px wide.
 - [x] My site matches my design.
-- [ ] If I changed the design while I built, my reflection says what changed and why.
+- [x] If I changed the design while I built, my reflection says what changed and why.
 
 ## Part 3 · The page: content
 Build page, Part 3, Required content.
@@ -107,7 +107,7 @@ Build page, Part 6. Due Wednesday, December 9, 1:00 p.m.
 ## Part 8 · Present
 Build page, Part 6. Wednesday, December 9, 1:00 to 3:00 p.m. You have five minutes.
 
-- [ ] I can say what I offer and who it is for, and show my call to action.
+- [x] I can say what I offer and who it is for, and show my call to action.
 - [x] I have one piece of work to show and open.
 - [x] I have one decision in my code to show: a variable, the breakpoint, the form or my motion.
 - [ ] I can say what changed between my Moodz and Vibes and this page.
