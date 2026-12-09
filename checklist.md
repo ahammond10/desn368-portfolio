@@ -8,23 +8,23 @@ Build page, Part 1.
 - [x] Renamed my old `index.html` to `learning-log.html`. Not moved, not deleted.
 - [x] Made a new `index.html`: the page I built.
 - [x] Made `css/portfolio.css` and linked it from the new `index.html`.
-- [ ] Left `css/style.css` where it was. `learning-log.html` still opens with its styles.
-- [ ] Put my service work’s images in `images/`.
+- [x] Left `css/style.css` where it was. `learning-log.html` still opens with its styles.
+- [x] Put my service work’s images in `images/`.
 - [x] Left `projects/` where it was, with `recipe/`, `tribute/` and `field-guide/` inside.
-- [ ] Every link in `learning-log.html` still works.
+- [x] Every link in `learning-log.html` still works.
 - [x] `reflection.html` and `thanks.html` sit beside `index.html`.
 
 ## Part 2 · Your design
 Design page, and build page, Part 2.
 
-- [ ] Looked back at my Week 1 Moodz and Vibes.
-- [ ] My Figma file has three pages: `Styles`, `Specs` and `Design`.
-- [ ] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
+- [x] Looked back at my Week 1 Moodz and Vibes.
+- [x] My Figma file has three pages: `Styles`, `Specs` and `Design`.
+- [x] `Specs` has my offer, my call to action, my services, my breakpoint and my motion.
 - [x] `Styles` has two fonts: one for headings, one for body text.
-- [ ] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
-- [ ] `Design` has a `Mobile` frame, 375px wide.
-- [ ] `Design` has a `Desktop` frame, 1280px wide.
-- [ ] My site matches my design.
+- [x] `Styles` has five colors: background, text, accent, secondary, and one for error or success.
+- [x] `Design` has a `Mobile` frame, 375px wide.
+- [x] `Design` has a `Desktop` frame, 1280px wide.
+- [x] My site matches my design.
 - [ ] If I changed the design while I built, my reflection says what changed and why.
 
 ## Part 3 · The page: content
@@ -40,7 +40,7 @@ Build page, Part 3, Required content.
 - [x] Work: my tribute, linked to `projects/tribute/`.
 - [x] Work: my field guide, linked to `projects/field-guide/`.
 - [x] Work that shows my service.
-- [ ] Each piece of work has an image, a title, a short description and a link.
+- [x] Each piece of work has an image, a title, a short description and a link.
 - [x] Contact form: name, email, message and a button.
 - [x] External links: my GitHub profile, and LinkedIn or other accounts if I have them.
 - [x] Footer: a copyright line.

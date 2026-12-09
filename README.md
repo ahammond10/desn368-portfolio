@@ -33,6 +33,7 @@ I used a dark background with off-white text and a seafoam button so “Request 
 - **Button accent:** Seafoam (`#A2DCC4`)
 - **Cards and sections:** Gray (`#3B403D`)
 - **Header and footer:** Muted blue (`#2E414B`)
+- **Error:** Red (`#DC2357`)
 
 [View my Figma file](https://www.figma.com/design/u4I9tIZ7tl4QfwPSe2KXeW/portfolio-landing-hammond-f26?node-id=1-3&p=f&t=hz3DI1gQ6uh1zaSg-0)
 

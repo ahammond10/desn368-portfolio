@@ -7,6 +7,7 @@
   --mint: #a2dcc4;
   --heading-font: "Barlow Semi Condensed", Arial, sans-serif;
   --body-font: "Roboto", Arial, sans-serif;
+  --error: #DC2357;
 }
 
 /* Base styles */
@@ -54,11 +55,11 @@ a:link {
 }
 
 a:visited {
-  color: var(--mint);
+  color: var(--text);
 }
 
 a:hover {
-  color: white;
+  color: var(--mint);
 }
 
 a:active {
@@ -358,4 +359,9 @@ a:focus, input:focus, textarea:focus, button:focus {
   .request-button {
     transition: none;
   }
+}
+
+input:user-invalid,
+textarea:user-invalid {
+  border: 2px solid var(--error);
 }
